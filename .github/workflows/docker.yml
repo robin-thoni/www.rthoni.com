@@ -18,6 +18,12 @@ jobs:
       - name: Check out source
         uses: actions/checkout@v4
 
+      - name: Build resume PDF
+        uses: xu-cheng/latex-action@v4
+        with:
+          root_file: resume/Robin_THONI_resume.tex
+          latexmk_use_lualatex: true
+
       - name: Set up Docker Buildx
         uses: docker/setup-buildx-action@v3
 
