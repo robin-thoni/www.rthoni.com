@@ -21,7 +21,8 @@ jobs:
       - name: Build resume PDF
         uses: xu-cheng/latex-action@v4
         with:
-          root_file: resume/Robin_THONI_resume.tex
+          working_directory: resume
+          root_file: Robin_THONI_resume.tex
           latexmk_use_lualatex: true
 
       - name: Set up Docker Buildx
